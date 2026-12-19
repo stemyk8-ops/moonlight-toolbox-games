@@ -58,6 +58,7 @@
 - 月光游戏中心：https://xylzy.top/games/
 - 攻略教程：https://xylzy.top/guides/moonlight-games-2026-guide.html
 - AI 工作台：https://store.xylzy.top/ai-staff/
-
+- 小月亮 SEO 体检（免费网站 SEO & AI GEO 诊断）：https://seo.xylzy.top/
+- 《道友，你先吃！》（4 人联机修仙博弈小游戏）：https://xylzy.top/play/cauldron/
 ---
 小月亮百宝箱（xylzy.top）· 免费在线工具箱 · 月光游戏中心
